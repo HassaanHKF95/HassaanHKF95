@@ -1,25 +1,148 @@
-# 💫 About Me:
-🔭 I’m currently working on building Android apps and exploring Flutter world.<br>👯 I’m looking to collaborate on mobile app projects, especially Android or cross-platform apps.<br>🤝 I’m looking for help with gaining more freelance clients and scaling app development projects.<br>🌱 I’m currently learning Jetpack Compose(Advance), Flutter development, and AI tools as co-worker dev.<br>💬 Ask me about Android development, app performance enhancement, live crashes/bugs or creating MVPs and full-scale apps.<br>⚡ Fun fact I’ve worked on UAE & Abu Dhabi government apps like Experience Abu Dhabi and UAE MOFA.
+<!-- HEADER -->
+<h1 align="center">Hi 👋, I'm HASSAN KALEEM</h1>
+<h3 align="center">Senior Software Engineer - Android | 9+ Years Experience | Building Scalable Mobile Apps</h3>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hassan-kaleem-farooqi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hassan.developer666@gmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Realm](https://img.shields.io/badge/Realm-39477F?style=for-the-badge&logo=realm&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=HassaanHKF95&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=HassaanHKF95&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HassaanHKF95&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=HassaanHKF95&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=800&lines=Android+Engineer+%7C+Kotlin+%7C+Jetpack+Compose;Clean+Architecture+Advocate;Building+High-Performance+Mobile+Apps;500K%2B+Users+Impacted+🚀;An+Android+Geek+%3A)" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=HassaanHKF95&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/hassan-hkf) 
+<!-- SOCIAL BADGES -->
+<p align="center">
+  <a href="mailto:hassan.developer666@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/hassan-kaleem-farooqi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/HassaanHKF95"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+---
+
+## 🚀 About Me
+
+I’m a **Senior Android Engineer with 9+ years of experience** building **scalable, secure, and high-performance mobile applications**.  
+Currently working at **Meri Sehat (Getz Pharma)**, delivering impactful healthcare solutions used by **500K+ users**.
+
+I specialize in **Clean Architecture, MVVM, and performance optimization**, and I’ve contributed to **government-level applications** and enterprise-grade solutions.
+
+---
+
+## 🔭 Current Focus
+
+- 🚀 Leading development of **Meri Sehat App (500K+ downloads)**
+- 📱 Building scalable apps using **Kotlin + Jetpack Compose**
+- ⚡ Improving app performance, stability & user retention
+- 🧠 Mentoring developers on **Clean Architecture & MVVM**
+
+---
+
+## 🏆 Key Achievements
+
+- 📈 Increased **user retention by 18%** via secure OTP & analytics integration  
+- 🛠 Reduced **bug reports by 30%** by mentoring engineers  
+- 🌍 Built **UAE Government Apps (MOFA & Experience Abu Dhabi)**  
+- ⭐ Delivered apps with **4.4★+ ratings on Play Store**  
+- 🔧 Reduced support requests by **25%** via UX optimization  
+
+---
+
+## 📱 Featured Apps
+
+| App | Description |
+|-----|------------|
+| [Meri Sehat](https://play.google.com/store/apps/details?id=pk.merisehat.app) | Healthcare platform with appointments, vitals & doctor search |
+| [Experience Abu Dhabi](https://play.google.com/store/apps/details?id=com.visitabudhabi.android) | Official tourism app (Govt. of Abu Dhabi) |
+| [UAE MOFA](https://play.google.com/store/apps/details?id=com.mob.uae) | Official UAE government services app |
+| [Jazz People](https://play.google.com/store/apps/details?id=com.mobilink.peopleapp) | Employee engagement platform |
+| [Jazz Business Assurance](https://play.google.com/store/apps/details?id=com.jazz.ba) | Enterprise business monitoring solution |
+
+---
+
+## 🛠 Tech Stack
+
+### 👨‍💻 Languages
+![Kotlin](https://img.shields.io/badge/Kotlin-000?style=for-the-badge&logo=kotlin)
+![Java](https://img.shields.io/badge/Java-000?style=for-the-badge&logo=java)
+
+### 📱 Android
+![Android](https://img.shields.io/badge/Android-000?style=for-the-badge&logo=android)
+![Jetpack Compose](https://img.shields.io/badge/Compose-000?style=for-the-badge&logo=jetpackcompose)
+![MVVM](https://img.shields.io/badge/MVVM-000?style=for-the-badge)
+![Hilt](https://img.shields.io/badge/Hilt-000?style=for-the-badge)
+![Navigation](https://img.shields.io/badge/Navigation-000?style=for-the-badge)
+
+### 🧠 Architecture & Tools
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-000?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-000?style=for-the-badge&logo=firebase)
+![Room DB](https://img.shields.io/badge/Room-000?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-000?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git)
+
+### 🔌 Advanced Integrations
+![WebRTC](https://img.shields.io/badge/WebRTC-000?style=for-the-badge)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-000?style=for-the-badge)
+![Google Maps](https://img.shields.io/badge/Google_Maps-000?style=for-the-badge&logo=googlemaps)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HassaanHKF95&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HassaanHKF95&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HassaanHKF95&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🎓 Education & Certifications
+
+🎓 **BS Computer Science** — University of Karachi  
+📜 **Android Certification (TestDome)**  
+🔗 https://www.testdome.com/certificates/821f613f2654486d93bcd1ebca2c19b1  
+
+---
+
+## 🧠 Thought Leadership
+
+💬 I love sharing insights on:
+- Native vs Hybrid Development  
+- Scalable Mobile Architectures  
+- Performance Optimization Techniques  
+- Real-world Android Engineering Challenges  
+
+---
+
+## 🤝 Let's Collaborate
+
+I'm open to:
+
+- 🎤 Speaking Opportunities  
+- 👨‍🏫 Mentoring Developers  
+- 🤝 Tech Collaborations  
+- 💼 Consulting Projects  
+
+📩 **Email:** hassan.developer666@gmail.com  
+
+---
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=HassaanHKF95&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+## ⚡ Fun Fact
+
+> "An Android Geek :) who loves turning complex problems into scalable mobile solutions 🚀"
+
+---
+
+<!-- FOOTER -->
+<p align="center">
+  Last Updated: March 2026
+</p>
